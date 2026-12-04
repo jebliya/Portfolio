@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)https://agent-6b127d34e47c6ac-%2Dflourishing-toffee-150d64.netlify.app/ -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Rita Rabia – Étudiante BTS SIO SISR, passionnée par la data, le management IT et le Business Analysis.">
+  <title>Rita Rabia · Portfolio BTS SIO SISR</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link href="./index_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./index_files/style.css">
+</head>
+
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor" style="transform: translate(673px, 600px);"></div>
+  <div class="cursor-follower" id="cursorFollower" style="transform: translate(669.612px, 594.114px); width: 50px; height: 50px; opacity: 0.25;"></div>
+
+  <!-- ========== PARTICLES ========== -->
+  <canvas id="particleCanvas" width="1440" height="771"></canvas>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-text">RR</span>
+      <div class="brand-dot"></div>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#apropos" class="nav-link">À propos</a></li>
+      <li><a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#formation" class="nav-link">Formation</a></li>
+      <li><a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#experiences" class="nav-link">Expériences</a></li>
+      <li><a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#veille" class="nav-link">Veille</a></li>
+      <li><a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#contact" class="nav-link">Contact</a></li>
+      <li><a href="https://github.com/jebliya" class="nav-link nav-social" target="_blank" rel="noopener" id="nav-github">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/rita-rabia-aa9246355" class="nav-link nav-social nav-linkedin" target="_blank" rel="noopener" id="nav-linkedin">LinkedIn</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-copy visible" data-aos="">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Étudiante BTS SIO · Option SISR
+        </div>
+        <h1 class="hero-title">
+          <span class="title-line">Étudiante en</span>
+          <span class="title-line gradient-text">informatique</span>
+        </h1>
+        <p class="hero-subtitle">Rita Rabia — <strong>systèmes et réseaux</strong></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/rita_rabia_cv.pdf" target="_blank" id="btn-cv">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Mon CV
+          </a>
+          <a class="btn btn-outline" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/grille_synthese_remplie.pdf" target="_blank" rel="noopener" id="btn-synthese">
+            Grille de synthèse
+          </a>
+          <a class="btn btn-outline" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#experiences" id="btn-exp">
+            Explorer mes expériences
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value counter" data-target="6">6+</span>
+            <span class="stat-label">Fiches de mission</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value counter" data-target="4">4+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Langues</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual visible" data-aos="">
+        <div class="profile-ring">
+          <div class="profile-card">
+            <img src="./index_files/Photo_unique.jpeg" alt="Photo de Rita Rabia" class="profile-img">
+            <div class="profile-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+              Disponible
+            </div>
+          </div>
+          <div class="orbit orbit-1">
+            <div class="orbit-dot"></div>
+          </div>
+          <div class="orbit orbit-2">
+            <div class="orbit-dot"></div>
+          </div>
+        </div>
+        <div class="floating-tags">
+          <div class="ftag ftag-1">📊 Data</div>
+          <div class="ftag ftag-2">🌐 Réseaux</div>
+          <div class="ftag ftag-3">🔐 Cyber</div>
+          <div class="ftag ftag-4">💼 MIAGE</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== À PROPOS ========== -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">01</span>
+          <h2 class="section-title">À propos de moi</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text visible" data-aos="">
+            <p>Depuis le lycée, j'ai toujours été attirée par l'informatique, tout en développant un intérêt fort pour
+              l'histoire, la géopolitique et la cyberpolitique. Je suis également passionnée par l'économie, un intérêt
+              que je cultive en parallèle de la géopolitique et de ma préparation à Sciences Po Paris. J'ai choisi des
+              spécialités orientées sciences humaines, puis j'ai fait une année de médecine par curiosité et goût du défi.</p>
+            <p style="margin-top:14px;">Le déclic est arrivé lors de mon stage à l'<strong>École 42</strong> en 2025.
+              J'y ai découvert un environnement technique stimulant et compris que l'informatique serait mon vrai projet
+              d'avenir. Aujourd'hui en BTS SIO SISR, je vise un parcours en <strong>Licence puis Master MIAGE</strong>
+              (Méthodes Informatiques Appliquées à la Gestion des Entreprises) pour devenir
+              <strong>Business Analyst</strong> — un métier à la croisée du management, de l'économie et de l'informatique.</p>
+          </div>
+          <div class="about-cards visible" data-aos="">
+            <div class="info-card" id="info-objective">
+              <div class="info-icon">🎯</div>
+              <div>
+                <strong>Objectif</strong>
+                <p>Business Analyst</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-formation">
+              <div class="info-icon">🎓</div>
+              <div>
+                <strong>Formation</strong>
+                <p>BTS SIO SISR → MIAGE</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-langues">
+              <div class="info-icon">🌍</div>
+              <div>
+                <strong>Langues</strong>
+                <p>Français · Arabe · Anglais · Espagnol</p>
+              </div>
+            </div>
+            <div class="info-card" id="info-localisation">
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Localisation</strong>
+                <p>France · Mobilité totale</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PARCOURS ========== -->
+    <section id="parcours" class="section section-alt">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">02</span>
+          <h2 class="section-title">Mon Parcours</h2>
+        </div>
+        <div class="timeline visible" data-aos="">
+          <div class="timeline-item" id="tl-lycee">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">Lycée</span>
+              <h3>Baccalauréat Général</h3>
+              <p>HGGSP, SES, option DNL · Préparation Sciences Po Paris · Intérêt marqué pour la géopolitique et le
+                numérique.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-medecine">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">Après le bac</span>
+              <h3>Médecine – L'art du challenge</h3>
+              <p>Année de médecine portée par la curiosité et le goût du défi intellectuel. Une expérience qui forge la
+                rigueur.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-42">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">2025</span>
+              <h3>⚡ Déclic – École 42 Paris</h3>
+              <p>Stage décisif. Découverte du code, de la logique technique et de l'environnement professionnel IT. Le
+                tournant de mon parcours.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-bts-cned">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">2025 – 2026</span>
+              <h3>Première année de BTS SIO – CNED</h3>
+              <p>Première année de BTS Services Informatiques aux Organisations, option SISR, suivie à distance avec le
+                CNED.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-insta">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">Actuellement</span>
+              <h3>BTS SIO SISR – INSTA CFA de Paris</h3>
+              <p>Je poursuis ma formation en systèmes et réseaux à INSTA CFA de Paris, après une première année suivie au
+                CNED.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-alternance">
+            <div class="tl-dot tl-dot-accent"></div>
+            <div class="tl-content tl-content-accent">
+              <span class="tl-year">2026 – 2028</span>
+              <h3>💼 Alternance – I&amp;B Paris</h3>
+              <p>Technicienne informatique chez I&amp;B, société de conseil en affaires et gestion, à Champigny-sur-Marne.</p>
+            </div>
+          </div>
+          <div class="timeline-item" id="tl-miage">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <span class="tl-year">Objectif</span>
+              <h3>🎓 Licence &amp; Master MIAGE</h3>
+              <p>Poursuite d'études en MIAGE — Méthodes Informatiques Appliquées à la Gestion des Entreprises. 
+                Un parcours alliant informatique, management et économie pour devenir Business Analyst.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FORMATION ========== -->
+    <section id="formation" class="section">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">03</span>
+          <h2 class="section-title">Ma Formation – BTS SIO SISR</h2>
+        </div>
+        <div class="formation-grid visible" data-aos="">
+          <div class="formation-intro">
+            <p>Le <strong>BTS Services Informatiques aux Organisations (SIO)</strong> forme des techniciens supérieurs
+              capables de répondre aux besoins informatiques des entreprises. L'option <strong>SISR (Solutions
+                d'Infrastructure, Systèmes et Réseaux)</strong> est orientée vers la gestion, la sécurisation et
+              l'optimisation des systèmes d'information.</p>
+            <p style="margin-top:12px">Après une première année suivie au CNED, je poursuis actuellement mon BTS SIO
+              SISR à <strong>INSTA CFA de Paris</strong>. La formation couvre les systèmes, les réseaux, la cybersécurité,
+              la virtualisation et le développement, avec des périodes en milieu professionnel.</p>
+          </div>
+          <div class="formation-blocks">
+            <div class="formation-block" id="fb-sisr">
+              <div class="fb-icon">🌐</div>
+              <div>
+                <strong>Systèmes &amp; Réseaux</strong>
+                <p>Administration Windows Server, Linux Debian, Active Directory, DHCP, DNS, Cisco CLI</p>
+              </div>
+            </div>
+            <div class="formation-block" id="fb-secu">
+              <div class="fb-icon">🔐</div>
+              <div>
+                <strong>Cybersécurité</strong>
+                <p>Pare-feu, sécurisation des postes, gestion des accès, sensibilisation aux risques</p>
+              </div>
+            </div>
+            <div class="formation-block" id="fb-gestion">
+              <div class="fb-icon">🖥️</div>
+              <div>
+                <strong>Gestion de parc</strong>
+                <p>OCS Inventory, GLPI, gestion des tickets d'incident, inventaire et maintenance</p>
+              </div>
+            </div>
+            <div class="formation-block" id="fb-dev">
+              <div class="fb-icon">💻</div>
+              <div>
+                <strong>Services Web &amp; BDD</strong>
+                <p>Apache 2 (Debian), MariaDB, HTML/CSS/JavaScript, Python, Bash</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MÉTIER VISÉ ========== -->
+    <section id="metiers" class="section section-alt">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">04</span>
+          <h2 class="section-title">Métier Visé</h2>
+        </div>
+        <div class="metiers-grid visible" data-aos="">
+          <article class="metier-card metier-featured" id="metier-ba">
+            <div class="metier-icon">📊</div>
+            <div class="metier-badge">Objectif principal</div>
+            <h3>Business Analyst</h3>
+            <p>Faire le pont entre les équipes métier et IT : analyser les besoins, modéliser les processus,
+              rédiger les cahiers des charges et piloter les projets de transformation digitale. Un rôle stratégique
+              à la croisée du management, de l'économie et de l'informatique.</p>
+            <div class="metier-skills">
+              <span>Analyse de données</span><span>Power BI</span><span>SQL</span><span>Gestion de projet</span><span>UML</span>
+            </div>
+            <div style="margin-top: 20px;">
+              <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/carte_heuristique.html" target="_blank" class="btn btn-outline" style="width: 100%; text-align: center; padding: 10px; font-size: 0.9rem;">🗺️ Voir la Carte
+                Heuristique</a>
+            </div>
+          </article>
+          <article class="metier-card" id="metier-parcours">
+            <div class="metier-icon">🎓</div>
+            <div class="metier-badge">Parcours envisagé</div>
+            <h3>MIAGE — Management &amp; Informatique</h3>
+            <p>Licence puis Master MIAGE (Méthodes Informatiques Appliquées à la Gestion des Entreprises). 
+              Une formation universitaire qui allie informatique, mathématiques, économie et gestion pour 
+              former des professionnels polyvalents du numérique.</p>
+            <div class="metier-skills">
+              <span>Informatique</span><span>Économie</span><span>Management</span><span>Data</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPÉRIENCES & MISSIONS ========== -->
+    <section id="experiences" class="section">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">05</span>
+          <h2 class="section-title">Expériences &amp; Missions</h2>
+        </div>
+
+        <div class="exp-tabs-wrapper visible" data-aos="">
+          <!-- Navigation des onglets -->
+          <div class="exp-tabs-nav">
+            <button class="exp-tab-btn active" data-tab="tab-stage">
+              <span class="tab-icon">🌍</span> Stages
+            </button>
+            <button class="exp-tab-btn" data-tab="tab-alternance">
+              <span class="tab-icon">💼</span> Alternance
+            </button>
+            <button class="exp-tab-btn" data-tab="tab-projets">
+              <span class="tab-icon">🚀</span> Atelier 2
+            </button>
+            <button class="exp-tab-btn" data-tab="tab-synthese">
+              <span class="tab-icon">📋</span> Grille de synthèse
+            </button>
+          </div>
+
+          <div class="exp-tabs-content">
+
+            <!-- ONGLET 1 : STAGES -->
+            <div class="exp-tab-pane active" id="tab-stage">
+              <div class="exp-grid">
+
+                <!-- École 42 -->
+                <article class="exp-card exp-card-featured" id="exp-42">
+                  <div class="exp-img-wrap">
+                    <img src="./index_files/Ecole_42.jpeg" alt="École 42 Paris" class="exp-img zoomable" onclick="openLightbox(this, 'img')">
+                    <div class="exp-img-overlay"></div>
+                    <div class="exp-img-label">⚡ École 42 Paris</div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Stage · Découverte</span>
+                      <span class="exp-date">2025</span>
+                    </div>
+                    <h3>École 42 Paris</h3>
+                    <p>Stage au sein de l'École 42, école innovante fondée sur la pédagogie par projets et le
+                      peer-learning. J'y ai découvert l'environnement professionnel IT, la logique de développement et
+                      la culture du monde informatique.</p>
+                    <ul class="exp-list">
+                      <li>Immersion dans un environnement de développement professionnel</li>
+                      <li>Initiation à la logique algorithmique et à la résolution de problèmes</li>
+                      <li>Découverte de la culture open source et du travail collaboratif</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <span>Logique</span><span>Peer-learning</span><span>Open source</span><span>Culture IT</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="exp-card" id="exp-java">
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Stage · 1 mois</span>
+                      <span class="exp-date">Java · Cybersécurité</span>
+                    </div>
+                    <h3>Stage en Java orienté cybersécurité</h3>
+                    <p>Stage d'un mois consacré à la découverte de Java dans un contexte orienté cybersécurité.
+                      Cette expérience m'a permis de faire le lien entre programmation et enjeux de sécurité.</p>
+                    <div class="exp-tags">
+                      <span>Java</span><span>Programmation</span><span>Cybersécurité</span>
+                    </div>
+                    <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-stage-java-cyber.pdf" target="_blank" rel="noopener">📄 Voir la fiche du stage</a>
+                  </div>
+                </article>
+
+                <!-- Service Civique -->
+                <article class="exp-card" id="exp-civique">
+                  <div class="exp-img-wrap">
+                    <img src="./index_files/Service_Civique.jpeg" alt="Service Civique" class="exp-img zoomable" onclick="openLightbox(this, 'img')">
+                    <div class="exp-img-overlay"></div>
+                    <div class="exp-img-label">🏫 Service Civique</div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Service Civique</span>
+                      <span class="exp-date">2025–2026</span>
+                    </div>
+                    <h3>Service Civique – Établissement Scolaire (France)</h3>
+                    <p>Mission de service civique axée sur le numérique au sein d'un établissement scolaire.</p>
+                    <ul class="exp-list">
+                      <li>Inventaire des ordinateurs disponibles dans l'établissement</li>
+                      <li>Installation d'un outil de supervision de l'usage des postes, dans un cadre éducatif</li>
+                      <li>Sensibilisation au phishing après un courriel frauduleux visant un membre du personnel</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-civique-inventaire.pdf" target="_blank" rel="noopener">📄 Fiche inventaire</a>
+                      <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-civique-supervision.pdf" target="_blank" rel="noopener">📄 Fiche supervision</a>
+                      <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-civique-phishing.pdf" target="_blank" rel="noopener">📄 Fiche sensibilisation</a>
+                    </div>
+                    <div class="exp-tags">
+                      <span>Support IT</span><span>Réseau</span><span>Sécurité postes</span><span>Sensibilisation</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Stage Maroc -->
+                <article class="exp-card" id="exp-academie">
+                  <div class="exp-gallery" id="gallery-maroc">
+                    <div class="gallery-main">
+                      <div class="gallery-slide active" data-type="img">
+                        <img src="./index_files/Baie_informatique.jpeg" alt="Baie informatique – Stage Maroc" class="gallery-main-img zoomable" onclick="openLightbox(this, 'img')">
+                      </div>
+                      <div class="gallery-slide" data-type="img">
+                        <img src="./index_files/Stage_Maorc_1.jpeg" alt="Stage Maroc" class="gallery-main-img zoomable" onclick="openLightbox(this, 'img')">
+                      </div>
+                      <div class="gallery-slide" data-type="img">
+                        <img src="./index_files/Serveur.jpeg" alt="Serveur – Stage Maroc" class="gallery-main-img zoomable" onclick="openLightbox(this, 'img')">
+                      </div>
+                      <div class="gallery-slide" data-type="video">
+                        <video class="gallery-main-video zoomable" controls="" preload="metadata" onclick="openLightbox(this, 'video')">
+                          <source src="images/video_stage.mov" type="video/mp4">
+                          <source src="images/video_stage.mov" type="video/quicktime">
+                        </video>
+                      </div>
+                      <button class="gallery-arrow gallery-prev" onclick="galleryNav('gallery-maroc',-1)" aria-label="Précédent">←</button>
+                      <button class="gallery-arrow gallery-next" onclick="galleryNav('gallery-maroc', 1)" aria-label="Suivant">→</button>
+                      <div class="gallery-counter"><span class="gallery-cur">1</span> / <span class="gallery-tot">4</span></div>
+                    </div>
+                    <div class="gallery-thumbs">
+                      <div class="gallery-thumb active" onclick="galleryGoto('gallery-maroc',0)">
+                        <img src="./index_files/Baie_informatique.jpeg" alt="Baie informatique">
+                      </div>
+                      <div class="gallery-thumb" onclick="galleryGoto('gallery-maroc',1)">
+                        <img src="./index_files/Stage_Maorc_1.jpeg" alt="Stage Maroc 1">
+                      </div>
+                      <div class="gallery-thumb" onclick="galleryGoto('gallery-maroc',2)">
+                        <img src="./index_files/Serveur.jpeg" alt="Serveur">
+                      </div>
+                      <div class="gallery-thumb gallery-thumb-video" onclick="galleryGoto('gallery-maroc',3)">
+                        <span class="thumb-play">▶</span>
+                        <span class="thumb-label">Vidéo</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Stage · 1 mois</span>
+                      <span class="exp-date">2025</span>
+                    </div>
+                    <h3>Stage cybersécurité &amp; infrastructure – Académie, Maroc</h3>
+                    <p>Stage d'un mois effectué en 2025 à l'Académie au Maroc. La première fiche porte sur une mission
+                      réalisée de durcissement de serveur; les deux autres sont des études de cas pédagogiques,
+                      clairement identifiées comme non réalisées en stage.</p>
+
+                    <!-- Mission réalisée et études de cas pédagogiques -->
+                    <h4 style="margin-top: 20px; color: var(--accent-secondary); font-size: 0.95rem;">📌 Mission réalisée et études de cas</h4>
+                    <div class="missions-list">
+                      <div class="mission-card">
+                        <div class="mission-number">01</div>
+                        <div class="mission-content">
+                          <h4>Durcissement d'un serveur Linux</h4>
+                          <p>Renforcement de la configuration d'un serveur, avec une attention portée aux accès et à
+                            l'exposition des services. Les paramètres techniques précis sont à confirmer à partir des
+                            notes de stage; la fiche distingue les exemples pédagogiques des opérations réellement
+                            documentées.</p>
+                          <div class="exp-tags" style="margin-top: 10px;">
+                            <span>Serveur</span><span>Durcissement</span><span>Cybersécurité</span>
+                          </div>
+                          <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-hardening-linux.pdf" target="_blank" rel="noopener">📄 Télécharger la fiche</a>
+                        </div>
+                      </div>
+                      <div class="mission-card">
+                        <div class="mission-number">02</div>
+                        <div class="mission-content">
+                          <h4>Étude de cas — préparer une migration Debian</h4>
+                          <p>Scénario pédagogique, non réalisé durant le stage : étudier la migration d'un ancien serveur
+                            Debian Squeeze vers une version maintenue. La démarche met l'accent sur l'inventaire, la
+                            sauvegarde, la compatibilité et la validation avant toute bascule.</p>
+                          <div class="exp-tags" style="margin-top: 10px;">
+                            <span>Étude de cas</span><span>Debian</span><span>Migration</span><span>Sauvegarde</span>
+                          </div>
+                          <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-migration-debian.pdf" target="_blank" rel="noopener">📄 Télécharger la fiche</a>
+                        </div>
+                      </div>
+                      <div class="mission-card">
+                        <div class="mission-number">03</div>
+                        <div class="mission-content">
+                          <h4>Étude de cas — inventaire et documentation d'un serveur</h4>
+                          <p>Scénario pédagogique, non réalisé durant le stage : établir une fiche technique du serveur
+                            (système, interfaces réseau et services actifs) afin de faciliter son suivi et les
+                            interventions de maintenance.</p>
+                          <div class="exp-tags" style="margin-top: 10px;">
+                            <span>Étude de cas</span><span>Inventaire</span><span>Linux</span><span>Documentation</span>
+                          </div>
+                          <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-inventaire-serveur.pdf" target="_blank" rel="noopener">📄 Télécharger la fiche</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Hackathon -->
+                <article class="exp-card" id="exp-hackathon">
+                  <div class="exp-img-wrap">
+                    <img src="./index_files/Hackaton.jpeg" alt="Hackathon ESISA Fès" class="exp-img zoomable" onclick="openLightbox(this, 'img')">
+                    <div class="exp-img-overlay"></div>
+                    <div class="exp-img-label">🏆 Hackathon ESISA</div>
+                  </div>
+                  <div class="exp-body">
+                    <div class="exp-meta">
+                      <span class="exp-type">Compétition</span>
+                      <span class="exp-date">2026</span>
+                    </div>
+                    <h3>Hackathon – ESISA Fès (Maroc)</h3>
+                    <p>Participation à un hackathon organisé par l'ESISA, grande école d'ingénierie orientée IA.</p>
+                    <ul class="exp-list">
+                      <li>Travail en équipe sous contrainte de temps et de ressources</li>
+                      <li>Conception et prototypage d'une solution technique innovante</li>
+                      <li>Présentation orale devant un jury de professionnels</li>
+                    </ul>
+                    <div class="exp-tags">
+                      <span>IA</span><span>Teamwork</span><span>Prototype</span><span>Présentation</span>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+
+            <!-- ONGLET 2 : ALTERNANCE -->
+            <div class="exp-tab-pane" id="tab-alternance">
+              <div class="cv-ats-layout">
+                <div class="cv-ats-main">
+                  <h3>Alternance – I&amp;B Paris</h3>
+                  <p class="cv-ats-subtitle">Technicienne Informatique · 2026 – 2028</p>
+                  <p>Alternance en tant que technicienne informatique chez <strong>I&amp;B</strong>, société spécialisée
+                    dans le conseil en affaires et gestion, située à <strong>Champigny-sur-Marne</strong>.
+                    Missions variées couvrant l'administration système, le support utilisateurs et l'optimisation
+                    de l'infrastructure IT.</p>
+
+                  <h4 style="margin-top: 24px; color: var(--accent-secondary); font-size: 0.95rem;">📌 Missions réalisées</h4>
+                  <div class="missions-list">
+                    <div class="mission-card">
+                      <div class="mission-number">01</div>
+                      <div class="mission-content">
+                        <h4>Déploiement et configuration de postes de travail</h4>
+                        <p>Installation et personnalisation des postes utilisateurs sous Windows 11 : configuration
+                          du système, jonction au domaine Active Directory, installation des logiciels métier,
+                          et paramétrage des profils utilisateurs avec les droits appropriés.</p>
+                        <div class="exp-tags" style="margin-top: 10px;">
+                          <span>Windows 11</span><span>Active Directory</span><span>GPO</span><span>Déploiement</span>
+                        </div>
+                        <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-deploiement-postes.pdf" target="_blank" rel="noopener">📄 Télécharger la fiche</a>
+                      </div>
+                    </div>
+                    <div class="mission-card">
+                      <div class="mission-number">02</div>
+                      <div class="mission-content">
+                        <h4>Administration réseau &amp; support utilisateurs</h4>
+                        <p>Gestion quotidienne du réseau local : supervision des équipements (switch, routeur, AP Wi-Fi),
+                          résolution des incidents réseau, support technique N1/N2 auprès des collaborateurs,
+                          et gestion des tickets d'incident via GLPI.</p>
+                        <div class="exp-tags" style="margin-top: 10px;">
+                          <span>Réseau</span><span>GLPI</span><span>Support N1/N2</span><span>Wi-Fi</span>
+                        </div>
+                        <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-support-reseau.pdf" target="_blank" rel="noopener">📄 Télécharger la fiche</a>
+                      </div>
+                    </div>
+                    <div class="mission-card">
+                      <div class="mission-number">03</div>
+                      <div class="mission-content">
+                        <h4>Mise en place d'une solution de sauvegarde automatisée</h4>
+                        <p>Conception et déploiement d'une stratégie de sauvegarde : identification des données
+                          critiques, configuration de tâches planifiées (scripts PowerShell + planificateur Windows),
+                          sauvegarde incrémentielle sur NAS, et rédaction de la procédure de restauration.</p>
+                        <div class="exp-tags" style="margin-top: 10px;">
+                          <span>Backup</span><span>PowerShell</span><span>NAS</span><span>PRA</span>
+                        </div>
+                        <a class="mission-schema-btn" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/fiche-sauvegarde.pdf" target="_blank" rel="noopener">📄 Télécharger la fiche</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="cv-ats-side">
+                  <div class="glass-card">
+                    <div class="glass-icon pulse-icon">💼</div>
+                    <h4>I&amp;B Paris</h4>
+                    <p>Société de conseil en <strong>affaires et gestion</strong> basée à Champigny-sur-Marne.
+                      Environnement PME dynamique avec des enjeux IT variés.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ONGLET 3 : ATELIER 2 -->
+            <div class="exp-tab-pane" id="tab-projets">
+              <div class="cv-ats-layout">
+                <div class="cv-ats-main">
+                  <h3>Atelier de Professionnalisation 2</h3>
+                  <p>Réalisations pratiques démontrant mes compétences en administration système et réseau dans le cadre
+                    de l'Atelier de Professionnalisation 2.</p>
+
+                  <ul class="exp-list cv-ats-list" style="margin-top:20px;">
+                    <li><strong>GLPI &amp; Ticketing (ITIL) :</strong> Déploiement et configuration d'un outil de ticketing
+                      sur serveur Debian pour la gestion de parc et le suivi d'incidents.</li>
+                    <li><strong>Active Directory &amp; GPO :</strong> Mise en place d'un serveur Windows Server 2022 :
+                      Active Directory, structure OU, comptes utilisateurs, stratégies de groupe.</li>
+                    <li><strong>Routage &amp; Segmentation (Packet Tracer) :</strong> Simulation de topologies multi-sites :
+                      segmentation VLAN, routage inter-VLAN, DHCP, DNS, ACL.</li>
+                  </ul>
+                  <div class="exp-tags mt-15">
+                    <span>GLPI</span><span>Windows Server 2022</span><span>Active Directory</span><span>Packet
+                      Tracer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ONGLET 4 : FICHE DE SYNTHÈSE -->
+            <div class="exp-tab-pane" id="tab-synthese">
+              <div class="tab-placeholder">
+                <div class="placeholder-icon">📋</div>
+                <h3>Grille de synthèse</h3>
+                <p>Retrouvez les missions, les compétences mobilisées et les solutions mises en œuvre.</p>
+                <a class="btn btn-primary" href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/fiches/grille_synthese_remplie.pdf" target="_blank" rel="noopener">
+                  Ouvrir la grille de synthèse
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== COMPÉTENCES ========== -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">06</span>
+          <h2 class="section-title">Compétences</h2>
+        </div>
+        <div class="skills-categories visible" data-aos="">
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🖥️</span> Gestion &amp; Support</h3>
+            <ul style="list-style-type: disc; margin-left: 20px; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+              <li><strong>Gestion de parc :</strong> OCS Inventory, GLPI</li>
+              <li><strong>Support utilisateurs &amp; tickets :</strong> GLPI</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🌐</span> Réseau (CLI)</h3>
+            <ul style="list-style-type: disc; margin-left: 20px; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+              <li><strong>Configuration d'équipements :</strong> switch/commutateur et routeur Cisco en ligne de
+                commande (CLI)</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">🔐</span> Système et réseau</h3>
+            <ul style="list-style-type: disc; margin-left: 20px; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+              <li>Installation et configuration de base d'OS (Windows, Debian, Ubuntu)</li>
+              <li>Gestion des comptes/groupes locaux : Windows 11, Debian, Ubuntu Desktop</li>
+              <li>Gestion des comptes, groupes et GPO dans un domaine Active Directory</li>
+              <li>Services d'impression et de sauvegarde : Microsoft Windows Server</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3 class="skill-cat-title"><span class="skill-cat-icon">💻</span> Web &amp; BDD</h3>
+            <ul style="list-style-type: disc; margin-left: 20px; font-size: 0.95rem; color: var(--text-secondary); line-height: 1.6;">
+              <li><strong>Installation du service Web :</strong> Apache 2 (Debian)</li>
+              <li><strong>Installation de base de données :</strong> MariaDB (Debian)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header visible" data-aos="">
+          <span class="section-number">07</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+        <div class="cert-grid" data-aos="">
+          <article class="cert-card" id="cert-senscyber">
+            <div class="cert-header">
+              <div class="cert-badge">🛡</div>
+              <span class="cert-status cert-done">Obtenu</span>
+            </div>
+            <h3>SensCyber</h3>
+            <p class="cert-org">ANSSI / Cybermalveillance.gouv.fr</p>
+            <p>Bons réflexes de cybersécurité et prévention des risques numériques.</p>
+            <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#" class="cert-download-btn" title="PDF bientôt disponible">📄 Voir le certificat</a>
+          </article>
+          <article class="cert-card" id="cert-cnil">
+            <div class="cert-header">
+              <div class="cert-badge">🔒</div>
+              <span class="cert-status cert-done">Obtenu</span>
+            </div>
+            <h3>CNIL – Protection des données</h3>
+            <p class="cert-org">CNIL</p>
+            <p>Enjeux RGPD et respect de la vie privée en contexte numérique.</p>
+            <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#" class="cert-download-btn" title="PDF bientôt disponible">📄 Voir le certificat</a>
+          </article>
+          <article class="cert-card" id="cert-anssi">
+            <div class="cert-header">
+              <div class="cert-badge">🇫🇷</div>
+              <span class="cert-status cert-done">Obtenu</span>
+            </div>
+            <h3>ANSSI – Sécurité numérique</h3>
+            <p class="cert-org">ANSSI</p>
+            <p>Réflexes essentiels de sécurité et sensibilisation aux menaces cyber.</p>
+            <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/#" class="cert-download-btn" title="PDF bientôt disponible">📄 Voir le certificat</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== VEILLE INFORMATIONNELLE ========== -->
+    <section id="veille" class="section section-alt">
+      <div class="container">
+        <div class="section-header" data-aos="">
+          <span class="section-number">08</span>
+          <h2 class="section-title">Veille Informationnelle</h2>
+        </div>
+        <p style="color: var(--text-secondary); margin-bottom: 30px; font-size: 1.05rem;" data-aos="">
+          Cette veille étudie les dépendances matérielles et industrielles du numérique : qui produit les composants,
+          qui relie les territoires et comment les choix d'infrastructure influencent la souveraineté numérique.
+          L'approche croise des cartes techniques, des travaux sectoriels et des politiques publiques.
+        </p>
+        <div class="veille-grid" data-aos="">
+          <article class="veille-card" id="veille-geopolitique-numerique">
+            <div class="veille-card-header">
+              <div class="veille-icon-wrap">🌐</div>
+              <div class="veille-badge">● Veille active</div>
+            </div>
+            <h3>Les frontières invisibles du numérique</h3>
+            <p><strong>Problématique :</strong> comment la concentration géographique des semi-conducteurs et les routes
+              des câbles sous-marins influencent-elles la souveraineté, le coût et la continuité des services
+              numériques ? Cette veille relie les décisions industrielles et diplomatiques aux choix concrets
+              d'infrastructure des organisations.</p>
+            <div class="veille-analysis">
+              <strong>Angle d'analyse</strong>
+              <p>Mettre en regard la géographie des usines de semi-conducteurs et celle des câbles sous-marins,
+                puis observer comment les États et les organisations cherchent à réduire leurs dépendances.</p>
+            </div>
+            <div class="veille-topics">
+              <span>Géopolitique du numérique</span>
+              <span>Câbles sous-marins</span>
+              <span>Semi-conducteurs</span>
+              <span>Souveraineté numérique</span>
+              <span>Continuité des infrastructures</span>
+            </div>
+            <div class="veille-divider"></div>
+            <div class="veille-sources-label">Sources spécialisées suivies</div>
+            <div class="veille-sources">
+              <a href="https://www.submarinecablemap.com/" target="_blank" rel="noopener" class="veille-source-link">
+                TeleGeography · carte des câbles</a>
+              <a href="https://www.iscpc.org/" target="_blank" rel="noopener" class="veille-source-link">
+                ICPC · protection et résilience des câbles</a>
+              <a href="https://digital-strategy.ec.europa.eu/en/policies/european-chips-act" target="_blank" rel="noopener" class="veille-source-link">Commission européenne · Chips Act</a>
+            </div>
+            <p style="color: var(--text-secondary); margin: 18px 26px 24px; font-size: 0.9rem;">
+              <strong>Ce que j'en tire pour le SISR :</strong> comprendre les dépendances d'un fournisseur ou d'une
+              route réseau, comparer les options d'hébergement et prévoir des solutions de continuité adaptées,
+              sans confondre souveraineté numérique, localisation des infrastructures et autonomie industrielle.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header" data-aos="">
+          <span class="section-number">09</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <div class="contact-grid" data-aos="">
+          <div class="contact-info">
+            <p class="contact-intro">Vous avez un projet, une opportunité de stage ou d'alternance ? N'hésitez pas à me
+              contacter !</p>
+            <div class="contact-links">
+              <a href="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/rita_rabia_cv.pdf" target="_blank" class="contact-link" id="contact-cv">
+                <span class="contact-link-icon">📄</span>
+                Télécharger mon CV
+              </a>
+              <a href="https://linkedin.com/in/rita-rabia-aa9246355" target="_blank" rel="noopener" class="contact-link contact-link-linkedin" id="contact-linkedin">
+                <span class="contact-link-icon">💼</span>
+                LinkedIn · Rita Rabia
+              </a>
+              <a href="https://github.com/jebliya" target="_blank" rel="noopener" class="contact-link contact-link-github" id="contact-github">
+                <span class="contact-link-icon">💻</span>
+                GitHub · jebliya
+              </a>
+            </div>
+          </div>
+          <!-- FORMULAIRE DE CONTACT FONCTIONNEL VIA FORMSUBMIT -->
+          <form class="contact-form" action="https://formsubmit.co/rita.rabia5@gmail.com" method="POST" id="contactForm">
+            <input type="hidden" name="_subject" value="Nouveau message depuis ton Portfolio !">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="box">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Nom</label>
+                <input type="text" id="f-name" name="Nom" placeholder="Votre nom" required="">
+              </div>
+              <div class="form-group">
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="Email" placeholder="votre@email.com" required="">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-subject">Objet</label>
+              <input type="text" id="f-subject" name="Objet" placeholder="Sujet de votre message">
+            </div>
+            <div class="form-group">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="Message" rows="5" placeholder="Votre message..." required=""></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="btn-send">
+              Envoyer le message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <div id="form-success" class="form-success hidden">✅ Le message va être envoyé ! (Vérifiez votre boîte
+              mail pour la première activation)</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">Rita Rabia</div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/rita-rabia-aa9246355" target="_blank" rel="noopener" id="footer-linkedin">LinkedIn</a>
+        <span>·</span>
+        <a href="https://github.com/jebliya" target="_blank" rel="noopener" id="footer-github">GitHub</a>
+      </div>
+      <p class="footer-sub">BTS SIO SISR · Business Analyst · MIAGE</p>
+      <p class="footer-copy">© 2026 · Rita Rabia</p>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <span class="lightbox-close" onclick="closeLightbox(event)">×</span>
+    <img id="lightbox-img" class="lightbox-content" src="https://agent-6b127d34e47c6ac--flourishing-toffee-150d64.netlify.app/" alt="Zoom" style="display:none;">
+    <video id="lightbox-video" class="lightbox-content" controls="" style="display:none;">
+      <source src="" type="video/mp4">
+    </video>
+  </div>
+
+  <script src="./index_files/script.js.téléchargement"></script>
+
+
+<script async="" src="./index_files/ar" data-netlify-deploy-id="6b1280a51ba4c1c3d2c96677" data-netlify-site-id="748aaa77-d903-4350-909a-73dd706089c0" data-agent-runner-id="6b127d34e47c6ac23737282b"></script>
+<script async="" src="./index_files/hud" data-nf-variant="owner-private" data-netlify-site-id="748aaa77-d903-4350-909a-73dd706089c0" data-app-host="app.netlify.com"></script>
+<iframe id="nl-hud-frame" title="Netlify" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 573px; height: 78px; clip-path: path(&quot;M 3 3 H 560 V 65 H 3 Z&quot;);" data-nl-ready="1" src="./index_files/saved_resource.html"></iframe></body></html>

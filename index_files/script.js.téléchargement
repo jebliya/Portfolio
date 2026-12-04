@@ -1,0 +1,215 @@
+// ===== CUSTOM CURSOR =====
+const cursor = document.getElementById('cursor');
+const follower = document.getElementById('cursorFollower');
+let mx = 0, my = 0, fx = 0, fy = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; if (cursor) cursor.style.transform = `translate(${mx}px,${my}px)`; });
+(function animFollower() {
+  fx += (mx - fx) * 0.12; fy += (my - fy) * 0.12;
+  if (follower) follower.style.transform = `translate(${fx}px,${fy}px)`;
+  requestAnimationFrame(animFollower);
+})();
+document.querySelectorAll('a,button,.exp-card,.cert-card,.info-card,.veille-card,.metier-card,.mission-card,.zoomable').forEach(el => {
+  el.addEventListener('mouseenter', () => { if (follower) { follower.style.width = '50px'; follower.style.height = '50px'; follower.style.opacity = '.25'; } });
+  el.addEventListener('mouseleave', () => { if (follower) { follower.style.width = '30px'; follower.style.height = '30px'; follower.style.opacity = '.15'; } });
+});
+
+// ===== PARTICLE CANVAS =====
+const canvas = document.getElementById('particleCanvas');
+if (canvas) {
+  const ctx = canvas.getContext('2d');
+  let W, H;
+  function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  resize(); window.addEventListener('resize', resize);
+
+  const particles = Array.from({ length: 120 }, () => ({
+    x: Math.random() * W, y: Math.random() * H,
+    vx: (Math.random() - .5) * .4, vy: (Math.random() - .5) * .4,
+    r: Math.random() * 1.8 + .5
+  }));
+
+  (function draw() {
+    ctx.clearRect(0, 0, W, H);
+    particles.forEach((p, i) => {
+      p.x += p.vx; p.y += p.vy;
+      if (p.x < 0 || p.x > W) p.vx *= -1;
+      if (p.y < 0 || p.y > H) p.vy *= -1;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(155, 45, 94, 0.5)';
+      ctx.fill();
+      for (let j = i + 1; j < particles.length; j++) {
+        const dx = p.x - particles[j].x, dy = p.y - particles[j].y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 120) {
+          ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(particles[j].x, particles[j].y);
+          ctx.strokeStyle = `rgba(155, 45, 94, ${.15 * (1 - dist / 120)})`;
+          ctx.stroke();
+        }
+      }
+    });
+    requestAnimationFrame(draw);
+  })();
+}
+
+// ===== NAVBAR SCROLL =====
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (navbar) navbar.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// ===== MOBILE MENU =====
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+if (navToggle && navLinks) {
+  navToggle.addEventListener('click', () => { navLinks.classList.toggle('open'); });
+  navLinks.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click', () => navLinks.classList.remove('open')));
+}
+
+// ===== AOS (Appear On Scroll) =====
+const aosEls = document.querySelectorAll('[data-aos]');
+if (aosEls.length) {
+  const aosObs = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        aosObs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  aosEls.forEach(el => aosObs.observe(el));
+}
+
+// ===== STAT COUNTERS =====
+document.querySelectorAll('.counter').forEach(c => {
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        const target = +c.dataset.target;
+        let cur = 0;
+        const step = target / 40;
+        const timer = setInterval(() => {
+          cur += step;
+          if (cur >= target) { cur = target; clearInterval(timer); c.textContent = target + '+'; }
+          else { c.textContent = Math.floor(cur); }
+        }, 40);
+        obs.unobserve(c);
+      }
+    });
+  }, { threshold: 0.5 });
+  obs.observe(c);
+});
+
+// ===== ACTIVE NAV LINK =====
+const sections = document.querySelectorAll('section[id]');
+const navLinksAll = document.querySelectorAll('.nav-link');
+if (sections.length && navLinksAll.length) {
+  const secObs = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinksAll.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, { threshold: 0.3, rootMargin: '-80px 0px -40% 0px' });
+  sections.forEach(s => secObs.observe(s));
+}
+
+// ===== TABS SWITCHING =====
+const tabBtns = document.querySelectorAll('.exp-tab-btn');
+const tabPanes = document.querySelectorAll('.exp-tab-pane');
+tabBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    tabBtns.forEach(b => b.classList.remove('active'));
+    tabPanes.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    const targetId = btn.dataset.tab;
+    const targetPane = document.getElementById(targetId);
+    if (targetPane) targetPane.classList.add('active');
+  });
+});
+
+// ===== GALLERY =====
+function galleryGoto(galleryId, index) {
+  const gallery = document.getElementById(galleryId);
+  if (!gallery) return;
+  const slides = gallery.querySelectorAll('.gallery-slide');
+  const thumbs = gallery.querySelectorAll('.gallery-thumb');
+  const counter = gallery.querySelector('.gallery-cur');
+  slides.forEach(s => s.classList.remove('active'));
+  thumbs.forEach(t => t.classList.remove('active'));
+  if (slides[index]) slides[index].classList.add('active');
+  if (thumbs[index]) thumbs[index].classList.add('active');
+  if (counter) counter.textContent = index + 1;
+}
+
+function galleryNav(galleryId, dir) {
+  const gallery = document.getElementById(galleryId);
+  if (!gallery) return;
+  const slides = gallery.querySelectorAll('.gallery-slide');
+  let cur = 0;
+  slides.forEach((s, i) => { if (s.classList.contains('active')) cur = i; });
+  let next = cur + dir;
+  if (next < 0) next = slides.length - 1;
+  if (next >= slides.length) next = 0;
+  galleryGoto(galleryId, next);
+}
+
+// ===== LIGHTBOX =====
+function openLightbox(el, type) {
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbVideo = document.getElementById('lightbox-video');
+  if (!lightbox) return;
+
+  if (type === 'img') {
+    lbImg.src = el.src;
+    lbImg.style.display = 'block';
+    lbVideo.style.display = 'none';
+    lbVideo.pause();
+  } else if (type === 'video') {
+    const source = el.querySelector('source') || el;
+    lbVideo.querySelector('source').src = source.src || el.src;
+    lbVideo.load();
+    lbVideo.style.display = 'block';
+    lbImg.style.display = 'none';
+  }
+  lightbox.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox(e) {
+  const lightbox = document.getElementById('lightbox');
+  const lbVideo = document.getElementById('lightbox-video');
+  if (e.target === lightbox || e.target.classList.contains('lightbox-close')) {
+    lightbox.classList.remove('active');
+    document.body.style.overflow = '';
+    if (lbVideo) lbVideo.pause();
+  }
+}
+
+// Close lightbox on Escape key
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    const lightbox = document.getElementById('lightbox');
+    if (lightbox && lightbox.classList.contains('active')) {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      const lbVideo = document.getElementById('lightbox-video');
+      if (lbVideo) lbVideo.pause();
+    }
+  }
+});
+
+// ===== CONTACT FORM =====
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+  contactForm.addEventListener('submit', function (e) {
+    const btn = this.querySelector('#btn-send');
+    if (btn) btn.textContent = 'Envoi en cours…';
+    setTimeout(() => {
+      const success = document.getElementById('form-success');
+      if (success) success.classList.remove('hidden');
+      if (btn) btn.textContent = 'Message envoyé ✓';
+    }, 1200);
+  });
+}
